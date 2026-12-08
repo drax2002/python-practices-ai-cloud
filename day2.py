@@ -3,9 +3,6 @@
 #     print(i, a[i])
 
 
-
-
-
 # student = {"name": "aman", "age": 20, "course": "AI"}
 # student.update({"course": "ML"})
 

@@ -23,7 +23,8 @@ def check_health(cpu,memory):
     elif cpu >= 70 or memory >= 80:
         return "Warning"
     else:
-        return "HEALTHY"
+        return "Healthy"
+
 
 
 for server in servers:
