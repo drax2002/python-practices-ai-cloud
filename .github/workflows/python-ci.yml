@@ -20,7 +20,7 @@ jobs:
           python-version: "3.12"
 
       - name: Check Python syntax
-        run: python -m py_compile day03/server_monitor.py
+        run: python -m py_compile python_scripts/server_monitor.py
 
       - name: Run server monitor
-        run: python day03/server_monitor.py
+        run: python python_scripts/server_monitor.py
