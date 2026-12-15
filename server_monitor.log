@@ -1,0 +1,75 @@
+================================
+Server: web-01
+CPU: 45% - HEALTHY
+Memory: 60% - HEALTHY
+Disk: 50% - HEALTHY
+Overall Health: HEALTHY
+================================
+
+================================
+Server: db-01
+CPU: 92% - CRITICAL
+Memory: 95% - CRITICAL
+Disk: 65% - HEALTHY
+Overall Health: CRITICAL
+================================
+
+================================
+Server: app-01
+CPU: 75% - WARNING
+Memory: 75% - HEALTHY
+Disk: 88% - WARNING
+Overall Health: WARNING
+================================
+
+================================
+Server: web-01
+CPU: 45% - HEALTHY
+Memory: 60% - HEALTHY
+Disk: 50% - HEALTHY
+Overall Health: HEALTHY
+================================
+
+================================
+Server: db-01
+CPU: 92% - CRITICAL
+Memory: 95% - CRITICAL
+Disk: 65% - HEALTHY
+Overall Health: CRITICAL
+================================
+
+================================
+Server: app-01
+CPU: 75% - WARNING
+Memory: 75% - HEALTHY
+Disk: 88% - WARNING
+Overall Health: WARNING
+================================
+
+================================
+Timestamp: 2026-12-15 13:04:36
+Server: web-01
+CPU: 45% - HEALTHY
+Memory: 60% - HEALTHY
+Disk: 50% - HEALTHY
+Overall Health: HEALTHY
+================================
+
+================================
+Timestamp: 2026-12-15 13:04:36
+Server: db-01
+CPU: 92% - CRITICAL
+Memory: 95% - CRITICAL
+Disk: 65% - HEALTHY
+Overall Health: CRITICAL
+================================
+
+================================
+Timestamp: 2026-12-15 13:04:36
+Server: app-01
+CPU: 75% - WARNING
+Memory: 75% - HEALTHY
+Disk: 88% - WARNING
+Overall Health: WARNING
+================================
+
