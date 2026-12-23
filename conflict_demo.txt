@@ -1,0 +1,3 @@
+Server Status: CRITICAL
+CPU Usage: 45%
+Memory Usage: 60%
