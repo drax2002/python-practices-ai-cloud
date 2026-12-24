@@ -37,7 +37,7 @@ def main():
     server = {
     "name": "EC2-Web-01",
     "instance_type": "t3.medium",
-    "cpu": 78,
+    "cpu": 90,
     "memory": 88,
     "disk": 72,
     "status": "CRITICAL"
