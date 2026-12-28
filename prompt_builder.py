@@ -52,3 +52,20 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+def build_llm_prompt(server):
+    incident_prompt = build_incident_prompt(server)
+
+    instructions = (
+        "\n\nReturn only these three sections:\n"
+        "1. Observed facts\n"
+        "2. Possible causes (unconfirmed)\n"
+        "3. Investigation steps (exactly two)\n"
+        "Do not add any other sections. "
+        "Do not claim an outage or root cause without evidence. "
+        "Use one action per investigation step. "
+        "Keep the entire response under 150 words."
+    )
+
+    return f"{incident_prompt}{instructions}"

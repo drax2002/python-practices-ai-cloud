@@ -2,7 +2,7 @@ import json
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
 from prompt_builder import validate_server
-from mock_llm_api import mock_llm_response
+from gemini_service import analyze_with_ai
 
 
 class MockAPIHandler(BaseHTTPRequestHandler):
@@ -28,9 +28,10 @@ class MockAPIHandler(BaseHTTPRequestHandler):
             server = payload["server"]
 
             validate_server(server)
-            response = mock_llm_response(prompt, server)
+            response = analyze_with_ai(prompt, server)
 
         except (ValueError, KeyError, TypeError) as error:
+            print(f"Request Error: {error}")
             self.send_json(400, {"error": str(error)})
             return
 

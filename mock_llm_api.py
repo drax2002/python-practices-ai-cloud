@@ -26,7 +26,14 @@ def mock_llm_response(prompt, server):
         "status": "success",
         "model": "mock-llm",
         "analysis": analysis,
-        "recommendations": recommendations
+        "recommendations": recommendations,
+        "additional metrics": [
+             "Check CloudWatch CPU utilization.",
+            "Review memory and disk utilization.",
+            "Inspect application and system logs."
+        ],
+        "fallback": True
+        
     }
 
     
