@@ -37,10 +37,14 @@ try:
         result = json.loads(response_body)
 
         print(f"Analysis: {result['analysis']}")
-        print("Recommendations:")
+        print("\nRecommendations:")
 
         for i, recommendation in enumerate(result["recommendations"], 1):
             print(f"{i}. {recommendation}")
+
+        print("\nAdditional metrics:")
+        for metric in result["additional_metrics"]:
+            print(f"- {metric}")
 
 
 except urllib.error.HTTPError as e:
